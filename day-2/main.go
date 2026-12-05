@@ -71,7 +71,7 @@ func pickHighestNextDist(current rune, possibleEntries map[rune]int, rtiMapping 
 	// if we can pick itself, thats the furthest
 	if possibleEntries[current] != 0 {
 		return current, 6
-		// if not, then we need to rotate backward over the
+		// if not, then we need to rotate backward over the mapping to find the next furthest
 	} else {
 		tmpCurrent := current
 		for {
